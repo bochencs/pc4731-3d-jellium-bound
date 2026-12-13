@@ -1,0 +1,8 @@
+# Research Log — PC-4731 (3D Coulomb Jellium / UEG Lower Bound)
+
+1. Verified the PC-4731 normalization directly against the registered PC-004731 checker (`energy_interval` on unit-density BCC gives outward enclosure $[-1.4442307515269700636398862,\ -1.4442307515269700576017327]$, matching Lewin–Lieb–Seiringer Eq. (10) in Hartree energy per particle).
+2. Constructed the positive-definite Coulomb minorant $f(x) = \operatorname{erf}(\sqrt{\pi}|x|)/|x| + e^{-t}(E(t)+O(t))$ paired with the exact order-$n$ Stieltjes–Padé rational minorant $N_{1/2,n}(t)/D_{1/2,n}(t) < F_{1/2}(t)$.
+3. Initial 10-node, $n=16$ prototype certified $w > -1.44810609887$, improving Lieb–Narnhofer (`-1.45079`), Generalised Superintelligence Nov 16 (`-1.4481787`), and Eriksson Dec 10 (`-1.4481284`).
+4. Scaled to 31 rational double roots ($n = 30$ Stieltjes order, 62 even and 62 odd Laguerre basis polynomials up to degree 123) and proved $w > -1.4481060852971098022511106$ in exact Python standard-library arithmetic (1,104/1,104 direct and 756/756 reciprocal positive Möbius coefficients across 12 intervals).
+5. Verified both the direct finite-volume UEG inequality (uniform in $N$) and the unrestricted deterministic thermodynamic jellium limit (particles anywhere in $\mathbb{R}^3$, dominated convergence of the $L^1$ overlap integral), plus the exact 62-point positive rational quadrature ceiling ($L_* < -1.44810608529710957$, remaining gap $< 2.312 \times 10^{-16}$).
+6. Ran `python3 -B -I verify_certificate.py` in a fresh isolated process (`proof_verification_output.txt`) and recorded the unmodified official checker's L0 verdict on the proof-only root (`check_output.txt`).

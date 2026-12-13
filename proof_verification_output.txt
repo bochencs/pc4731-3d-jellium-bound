@@ -1,0 +1,9 @@
+PASS: PC-004731 3D Coulomb jellium lower bound and finite-degree ceiling verified.
+  Double roots              : 31 (even/odd Laguerre count 62, max degree 123, Stieltjes n=30)
+  Quotient degrees          : direct=91, reciprocal=62
+  Positive Mobius coeffs    : direct=1104/1104, reciprocal=756/756
+  Certified lower bound     : w > -1.4481060852971098022511106
+  Exact objective enclosure : [-1.448106085297109802251110569615, -1.448106085297109802251110569614]
+  Finite-degree ceiling     : L_* < -1.448106085297109571173289216932 (< -1.44810608529710957)
+  Remaining gap in space    : < 2.311e-16
+  Timings                   : lower=48.08s, ceiling=42.81s, total=90.89s
